@@ -1,0 +1,11 @@
+body { font-family: "Hiragino Sans", "Meiryo", sans-serif; margin: 0; background: #f6f8f6; }
+.app { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+h1 { font-size: 22px; color: #2e6b3a; }
+.note { color: #666; font-size: 13px; }
+.filter-bar { display: flex; gap: 24px; margin: 16px 0; }
+.filter-bar select, .filter-bar input { padding: 4px 8px; font-size: 14px; }
+.level { padding: 2px 8px; border-radius: 10px; font-size: 12px; }
+.level-高 { background: #f8d7da; }
+.level-中 { background: #fff3cd; }
+.level-低 { background: #d4edda; }
+.error { color: #c00; }
